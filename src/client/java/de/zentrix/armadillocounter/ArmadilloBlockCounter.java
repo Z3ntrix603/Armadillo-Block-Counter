@@ -17,4 +17,8 @@ public final class ArmadilloBlockCounter {
 
         return count;
     }
+
+    public static String statusText(int count) {
+        return "Armadillos auf diesem Block: " + count;
+    }
 }

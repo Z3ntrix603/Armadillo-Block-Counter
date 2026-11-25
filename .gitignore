@@ -2,5 +2,6 @@
 .jdks/
 build/
 run/
+logs/
 .idea/
 *.iml

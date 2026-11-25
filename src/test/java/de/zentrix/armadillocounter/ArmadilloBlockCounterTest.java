@@ -33,4 +33,12 @@ class ArmadilloBlockCounterTest {
     void returnsZeroForNoLoadedArmadillos() {
         assertEquals(0, ArmadilloBlockCounter.countAt(List.of(), BlockPos.ZERO));
     }
+
+    @Test
+    void insertsTheCountIntoTheGermanHudLabel() {
+        assertEquals(
+                "Armadillos auf diesem Block: 17",
+                ArmadilloBlockCounter.statusText(17)
+        );
+    }
 }
