@@ -11,7 +11,11 @@ class ArmadilloBlockCounterTest {
     @Test
     void countsEveryArmadilloAtTheExactTargetPosition() {
         var target = new BlockPos(12, 64, -3);
-        var occupiedBlocks = List.of(target, target, target);
+        var occupiedBlocks = List.of(
+                new BlockPos(12, 64, -3),
+                new BlockPos(12, 64, -3),
+                new BlockPos(12, 64, -3)
+        );
 
         assertEquals(3, ArmadilloBlockCounter.countAt(occupiedBlocks, target));
     }
